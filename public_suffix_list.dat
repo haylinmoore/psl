@@ -6110,6 +6110,8 @@ va.us
 vi.us
 vt.us
 wa.us
+// Locality based registration of seattle.wa.us domains under RFC1480
+seattle.wa.us
 wi.us
 wv.us
 wy.us
